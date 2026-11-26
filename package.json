@@ -1,0 +1,9 @@
+{
+  "name": "fechou",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Fechou — assistente de compra em loja com IA (Challenge FIAP 2026 · Leroy Merlin)",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
